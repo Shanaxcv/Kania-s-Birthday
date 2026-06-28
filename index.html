@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Kania 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="bday-root">
+    <div class="stars-bg" id="stars-bg"></div>
+    <div class="floating-hearts" id="fhearts"></div>
+
+    <div class="name-title">Selamat<br>Ulang Tahun,<br>Kania Salsabila!</div>
+
+    <div class="cake-scene" id="cake-scene">
+      <svg class="cake-svg" width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="80" cy="130" rx="65" ry="14" fill="rgba(233,30,140,0.18)"/>
+        <rect x="22" y="90" width="116" height="40" rx="10" fill="#c2185b"/>
+        <rect x="14" y="78" width="132" height="24" rx="9" fill="#e91e8c"/>
+        <rect x="22" y="56" width="116" height="34" rx="9" fill="#ad1457"/>
+        <rect x="14" y="44" width="132" height="22" rx="8" fill="#e91e8c"/>
+        <path d="M14 60 Q30 52 46 60 Q62 68 78 60 Q94 52 110 60 Q126 68 146 60" stroke="#f48fb1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <path d="M22 88 Q36 80 50 88 Q64 96 78 88 Q92 80 106 88 Q120 96 134 88" stroke="#f48fb1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <rect x="52" y="34" width="8" height="16" rx="4" fill="#fff176"/>
+        <rect x="76" y="28" width="8" height="22" rx="4" fill="#fff176"/>
+        <rect x="100" y="34" width="8" height="16" rx="4" fill="#fff176"/>
+        <ellipse cx="56" cy="32" rx="5" ry="7" fill="#ffeb3b" opacity="0.9"/>
+        <ellipse cx="56" cy="30" rx="3" ry="5" fill="#ff9800"/>
+        <ellipse cx="80" cy="26" rx="5" ry="7" fill="#ffeb3b" opacity="0.9"/>
+        <ellipse cx="80" cy="24" rx="3" ry="5" fill="#ff9800"/>
+        <ellipse cx="104" cy="32" rx="5" ry="7" fill="#ffeb3b" opacity="0.9"/>
+        <ellipse cx="104" cy="30" rx="3" ry="5" fill="#ff9800"/>
+        <circle cx="40" cy="100" r="4" fill="#f48fb1"/>
+        <circle cx="64" cy="103" r="3" fill="#fff176"/>
+        <circle cx="88" cy="100" r="4" fill="#f48fb1"/>
+        <circle cx="112" cy="103" r="3" fill="#fff176"/>
+        <circle cx="30" cy="72" r="3" fill="#ce93d8"/>
+        <circle cx="60" cy="68" r="2.5" fill="#fff"/>
+        <circle cx="90" cy="72" r="3" fill="#ce93d8"/>
+        <circle cx="120" cy="68" r="2.5" fill="#fff"/>
+      </svg>
+    </div>
+
+    <div class="card-container" id="card-wrap">
+      <div class="card-inner" id="card-inner">
+
+        <div class="card-face card-front" id="card-front">
+          <div class="card-front-icon">💌</div>
+          <div class="card-front-label">Buka Pesannya</div>
+          <div class="card-front-hint">↕ Ketuk untuk membuka kartu</div>
+        </div>
+
+        <div class="card-face card-back" id="card-back">
+          <div class="confetti-container" id="conf-container"></div>
+          <p class="card-back-text">
+            Hope your day is filled with as much joy as you bring to everyone around you.<br><br>
+            I'm so proud of you and excited to see all the wonderful things you'll do next.<br><br>
+            You deserve the absolute best today. Have an incredible birthday! 🌸
+          </p>
+          <div class="card-back-sig">— With so much pride 💕</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="wish-pills" id="wish-pills">
+      <div class="wish-pill">🎉 Panjang Umur!</div>
+      <div class="wish-pill">✨ Selalu Bahagia</div>
+      <div class="wish-pill">💫 Mimpi Terwujud</div>
+      <div class="wish-pill">🌟 Sehat Selalu</div>
+      <div class="wish-pill">💕 Penuh Cinta</div>
+    </div>
+
+    <button class="play-btn" id="play-btn" onclick="triggerCelebration()">
+      🎵 Rayakan Sekarang!
+    </button>
+
+    <div class="bottom-msg">Semoga harimu seindah senyummu ✨</div>
+  </div>
+
+  <!-- Musik otomatis (opsional — taruh file lagu.mp3 di folder yang sama) -->
+  <audio id="lagu" autoplay loop>
+    <source src="lagu.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
